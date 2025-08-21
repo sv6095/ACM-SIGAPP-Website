@@ -181,18 +181,6 @@ npm start
 - Reduced motion support for accessibility
 - Efficient animation libraries (GSAP + Framer Motion)
 
-## 🚀 Deployment
-
-### Vercel (Recommended)
-1. Connect your GitHub repository to Vercel
-2. Configure environment variables if needed
-3. Deploy automatically on push
-
-### Manual Deployment
-```bash
-npm run build
-# Upload the .next folder to your hosting provider
-```
 
 ## 📝 Content Management
 
@@ -268,22 +256,12 @@ The project includes a comprehensive set of animation components:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-### Development Guidelines
-- Follow TypeScript best practices
-- Use Tailwind CSS for styling
-- Implement responsive design
-- Add proper accessibility attributes
-- Test animations with reduced motion preferences
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 📞 Contact
-
-- **Giridharan S** (Chairperson) 
-- **Divyan S** (Vice Chairperson) 
-- **Shantanu V** (Technical Director)
 - **Email**: srmacmsigapp@gmail.com
 - **Instagram**: [@srmacmsigapp](https://www.instagram.com/srmacmsigapp)
 - **LinkedIn**: [SRM ACM SIGAPP](https://www.linkedin.com/company/srm-acm-sigapp)
