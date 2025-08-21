@@ -1,0 +1,13 @@
+{
+  "technical": [
+    { "name": "Artificial Intelligence & ML", "icon": "BrainCircuit" },
+    { "name": "Research and Development", "icon": "FlaskConical" },
+    { "name": "Metaverse (AR/VR)", "icon": "View" },
+    { "name": "Web Development", "icon": "Code" }
+  ],
+  "nonTechnical": [
+    { "name": "Creative Team", "icon": "Paintbrush" },
+    { "name": "Event Management & Logistics", "icon": "CalendarDays" },
+    { "name": "Corporate Relations", "icon": "Briefcase" }
+  ]
+}

@@ -1,0 +1,221 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 12px;
+}
+
+html, body {
+  height: 100%;
+  background-color: #0b0f1a;
+  color: #e6edf6;
+  font-family: var(--font-inter);
+  scroll-behavior: smooth;
+}
+
+.app-grid {
+  background-image: theme('backgroundImage.grid');
+  background-size: theme('backgroundSize.grid');
+}
+
+.glass {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius);
+}
+
+/* Enhanced Animation Styles */
+.gradient-text {
+  background: linear-gradient(45deg, #00e5ff, #a855f7, #00e5ff);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shift 3s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.gradient-border {
+  position: relative;
+  background: linear-gradient(45deg, rgba(0,229,255,0.1), rgba(168,85,247,0.1));
+  border-radius: var(--radius);
+  padding: 1px;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  padding: 1px;
+  background: linear-gradient(45deg, #00e5ff, #a855f7);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gradient-border:hover::before {
+  opacity: 1;
+}
+
+.glitch-char {
+  display: inline-block;
+  position: relative;
+}
+
+.glitch-char::before,
+.glitch-char::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.glitch-char::before {
+  color: #ff0000;
+  animation: glitch-1 0.3s infinite;
+}
+
+.glitch-char::after {
+  color: #00ffff;
+  animation: glitch-2 0.3s infinite;
+}
+
+@keyframes glitch-1 {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+}
+
+@keyframes glitch-2 {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(2px, -2px); }
+  40% { transform: translate(2px, 2px); }
+  60% { transform: translate(-2px, -2px); }
+  80% { transform: translate(-2px, 2px); }
+}
+
+/* Magnetic hover effects */
+.magnetic-container {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.magnetic-glow {
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+/* Floating animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(180deg); }
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Staggered reveal animations */
+.staggered-reveal {
+  perspective: 1000px;
+}
+
+/* Parallax sections */
+.parallax-section {
+  will-change: transform;
+}
+
+/* Typewriter cursor */
+.typewriter-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  width: 1px;
+  background: currentColor;
+  height: 1em;
+  animation: cursor-blink 1s steps(1) infinite;
+}
+
+@keyframes cursor-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* Enhanced button animations */
+.btn-magnetic {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-magnetic::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-magnetic:hover::before {
+  left: 100%;
+}
+
+/* Scroll progress indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #00e5ff, #a855f7);
+  transform-origin: 0 50%;
+  z-index: 9999;
+}
+
+/* Gradient radial backgrounds */
+.bg-gradient-radial-cyan {
+  background: radial-gradient(circle at center, #00e5ff, transparent);
+}
+
+.bg-gradient-radial-purple {
+  background: radial-gradient(circle at center, #a855f7, transparent);
+}
+
+/* Liquid morph animations */
+.liquid-morph {
+  transition: border-radius 0.3s ease;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .floating,
+  .gradient-text,
+  .glitch-char::before,
+  .glitch-char::after {
+    animation: none !important;
+  }
+}

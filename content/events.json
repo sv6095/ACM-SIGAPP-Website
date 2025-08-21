@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "AI/ML Workshop Series",
+    "summary": "Learn the fundamentals of machine learning and artificial intelligence with hands-on projects.",
+    "date": "December 15, 2024",
+    "time": "2:00 PM - 5:00 PM",
+    "location": "SRMIST Main Campus, Block A",
+    "cta": "https://forms.gle/ai-ml-workshop"
+  },
+  {
+    "id": 2,
+    "title": "Web Development Bootcamp",
+    "summary": "Master modern web development with React, Next.js, and advanced CSS techniques.",
+    "date": "December 20, 2024",
+    "time": "10:00 AM - 4:00 PM",
+    "location": "Computer Science Lab, Block B",
+    "cta": "https://forms.gle/web-dev-bootcamp"
+  },
+  {
+    "id": 3,
+    "title": "AR/VR Innovation Hackathon",
+    "summary": "Build the future of immersive technology in our 24-hour hackathon.",
+    "date": "January 10, 2025",
+    "time": "9:00 AM - 9:00 AM (Next Day)",
+    "location": "Innovation Center",
+    "cta": "https://forms.gle/ar-vr-hackathon"
+  },
+  {
+    "id": 4,
+    "title": "Research Paper Presentation",
+    "summary": "Present your research findings and get feedback from industry experts.",
+    "date": "January 25, 2025",
+    "time": "3:00 PM - 6:00 PM",
+    "location": "Conference Hall, Block C",
+    "cta": "https://forms.gle/research-presentation"
+  }
+]

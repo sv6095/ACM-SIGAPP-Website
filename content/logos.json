@@ -1,0 +1,64 @@
+{
+  "institutions": {
+    "srm": {
+      "name": "SRM Institute of Science and Technology",
+      "logo": "/logos/institutions/srm-logo.png",
+      "alt": "SRM IST Logo",
+      "placeholder": "SRM"
+    },
+    "acm": {
+      "name": "Association for Computing Machinery",
+      "logo": "/logos/institutions/acm-logo.png",
+      "alt": "ACM Logo",
+      "placeholder": "ACM"
+    },
+    "nwc": {
+      "name": "NWC",
+      "logo": "/logos/institutions/nwc-logo.png",
+      "alt": "NWC Logo",
+      "placeholder": "NWC"
+    },
+    "school-of-computing": {
+      "name": "School of Computing",
+      "logo": "/logos/institutions/school-of-computing-logo.png",
+      "alt": "School of Computing Logo",
+      "placeholder": "SoC"
+    }
+  },
+  "clubs": {
+    "sigapp": {
+      "name": "ACM SIGAPP",
+      "logo": "/logos/clubs/sigapp-logo.png",
+      "alt": "ACM SIGAPP Logo",
+      "placeholder": "SIGAPP"
+    }
+  },
+  "partners": {
+  },
+  "domains": {
+    "ai-ml": {
+      "name": "AI/ML",
+      "logo": "/logos/domains/ai-ml-logo.png",
+      "alt": "AI/ML Domain Logo",
+      "placeholder": "🤖"
+    },
+    "web-dev": {
+      "name": "Web Development",
+      "logo": "/logos/domains/web-dev-logo.png",
+      "alt": "Web Development Logo",
+      "placeholder": "💻"
+    },
+    "ar-vr": {
+      "name": "AR/VR",
+      "logo": "/logos/domains/ar-vr-logo.png",
+      "alt": "AR/VR Domain Logo",
+      "placeholder": "🥽"
+    },
+    "research": {
+      "name": "Research & Development",
+      "logo": "/logos/domains/research-logo.png",
+      "alt": "Research Logo",
+      "placeholder": "🔬"
+    }
+  }
+}

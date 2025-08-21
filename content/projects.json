@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Project Alpha",
+    "domain": "Gen-AI",
+    "summary": "A cutting-edge generative model for text-to-image synthesis.",
+    "img": "/projects/alpha.png",
+    "github": "#"
+  },
+  {
+    "title": "SIGAPP Website",
+    "domain": "Web Dev",
+    "summary": "This very website, built with Next.js, Tailwind, and Framer Motion.",
+    "img": "/projects/website.png",
+    "github": "#"
+  },
+  {
+    "title": "AR Campus Tour",
+    "domain": "AR/VR",
+    "summary": "An augmented reality application for navigating the SRMIST campus.",
+    "img": "/projects/ar.png",
+    "github": "#"
+  }
+]

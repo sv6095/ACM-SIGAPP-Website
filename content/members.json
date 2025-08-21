@@ -1,0 +1,6 @@
+[
+  { "name": "Giridharan S", "role": "Chairperson", "skills": ["AI/ML", "R&D"], "img": "/members/giri.png", "linkedin": "#" },
+  { "name": "Divyan S", "role": "Vice Chairperson", "skills": ["Web Dev", "Gen-AI"], "img": "/members/divyan.png", "linkedin": "#" },
+  { "name": "Shantanu V", "role": "Technical Director", "skills": ["Creatives", "Management"], "img": "/members/shantanu.png", "linkedin": "#" },
+  { "name": "", "role": "Corporate Lead", "skills": ["Corporate", "Events"], "img": "/members/john.png", "linkedin": "#" }
+]
